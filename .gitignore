@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.spec
+config.json
+.env
+*.png
+*.jpg
+*.jpeg
+*.webp
